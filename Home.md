@@ -1,8 +1,4 @@
-# Welcome to the Aesto wiki!
-Free Ghost theme with membership support. Minimal content focused design with multi author supported.
-
-
-# Table Of Contents
+### Table Of Contents
 * [Installation](Installation) 
 * Search
 * Enable Disqus
