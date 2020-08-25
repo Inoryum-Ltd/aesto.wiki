@@ -3,7 +3,7 @@ Free Ghost theme with membership support. Minimal content focused design with mu
 
 
 # Table Of Contents
-* Installation 
+* [Installation](Installation) 
 * Search
 * Enable Disqus
 * Members / Subscription
