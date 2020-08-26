@@ -1,6 +1,6 @@
 ### Table Of Contents
 * [Installation](Installation) 
-* Search
+* [Search](Search)
 * Enable Disqus
 * Members / Subscription
 * Tags Page
